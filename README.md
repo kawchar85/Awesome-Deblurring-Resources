@@ -2,7 +2,7 @@
 
 A curated, structured collection of research papers, implementations, datasets, and benchmarks for image and video deblurring.
 
-**Coverage:** 2019–2026 · **Papers:** 154 · **Datasets:** 18
+**Coverage:** 2019–2026 · **Papers:** 154 · **Datasets:** 19
 
 > This file is generated from the structured research data. Edit the YAML catalog, not generated tables.
 
@@ -271,6 +271,7 @@ A curated, structured collection of research papers, implementations, datasets, 
 | GyroVD | Motion · Video | Video · Gyro | mixed | [Resource](https://github.com/rimchang/GyroDVD) |
 | HSD | Motion | Stereo | real | [Resource](https://github.com/shinhoju/PECA) |
 | CLDefocus | Defocus · Blur Synthesis | RGB | synthetic | [Resource](https://github.com/lykelee/CLDefocus) |
+| deblurring is solved | Motion · Video | RGB · Video | mixed | [Resource](https://deblurring.io) |
 
 ## Data & Maintenance
 

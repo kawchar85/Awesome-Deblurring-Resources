@@ -144,3 +144,11 @@ datasets:
     tasks: [defocus-deblurring, blur-synthesis]
     signals: [rgb]
     capture: synthetic
+
+  - id: deblurring-is-solved
+    name: deblurring is solved
+    url: "https://deblurring.io"
+    description: "Benchmark of 105 motion-deblurring methods with released weights, run with one protocol on 8 test sets (GoPro, REDS, DVD, BSD, RealBlur-J/R, GS-Blur, MIORe) with 10 per-frame metrics and A100 latency. All results are public as CSV."
+    tasks: [motion-deblurring, video-deblurring]
+    signals: [rgb, video]
+    capture: mixed
